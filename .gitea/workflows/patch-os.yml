@@ -14,7 +14,7 @@ jobs:
     uses: home/ansible/.gitea/workflows/patch-os.yml@main
     with:
       ntfy_url: ${{ vars.NTFY_URL }}
-      patch_host: ${{ vars.DEPLOY_HOST }}
+      patch_host: cloudflare-ip-updater.home.arpa
     secrets:
       ntfy_token: ${{ secrets.NTFY_TOKEN }}
       ssh_private_key: ${{ secrets.SSH_PRIVATE_KEY }}
